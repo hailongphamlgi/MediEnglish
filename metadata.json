@@ -1,0 +1,8 @@
+{
+  "name": "MediEnglish – Medical English for Doctors",
+  "description": "Nền tảng học tiếng Anh y khoa song ngữ Anh – Việt dành riêng cho bác sĩ và sinh viên y khoa Việt Nam.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
